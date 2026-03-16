@@ -29,3 +29,4 @@ python Bricks_Pyramid.py
 ```
 
 Enter a number of bricks, and get the pyramid height instantly.
+# Collatz-s_Hypothesis
